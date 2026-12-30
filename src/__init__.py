@@ -1,0 +1,3 @@
+"""M365 Mailbox PST Downloader application package."""
+
+__version__ = "2.3.0"
